@@ -70,11 +70,11 @@ A real-time collaborative brainstorming platform designed to help teams share, o
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SFE7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SFE7&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=SFE7&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -82,11 +82,11 @@ A real-time collaborative brainstorming platform designed to help teams share, o
 
 I'm always interested in connecting with developers, collaborating on projects, and exploring new technologies.
 
-📧 **Email:** YOUR_EMAIL
+📧 **Email:** ahmed911trabelsi@gmail.com
 
-💼 **LinkedIn:** YOUR_LINKEDIN_URL
+💼 **LinkedIn:** linkedin.com/in/ahmed-trabelsi-1044a8426/
 
-🐙 **GitHub:** [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+🐙 **GitHub:** [@YOUR_USERNAME](https://github.com/SFE7)
 
 ---
 
