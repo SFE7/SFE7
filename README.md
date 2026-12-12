@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Ahmed Trabelsi
+# Hey, I'm Ahmed Trabelsi
 
 ### Software Developer Student | Full-Stack Developer 
 
