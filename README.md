@@ -86,7 +86,7 @@ I'm always interested in connecting with developers, collaborating on projects, 
 
 💼 **LinkedIn:** linkedin.com/in/ahmed-trabelsi-1044a8426/
 
-🐙 **GitHub:** [@YOUR_USERNAME](https://github.com/SFE7)
+🐙 **GitHub:** [@Ahmed Trabelsi](https://github.com/SFE7)
 
 ---
 
