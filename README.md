@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Ahmed Trabelsi
 
-### Software Engineering Student | Full-Stack Developer | Tech Enthusiast
+### Software Developer Student | Full-Stack Developer | Tech Enthusiast
 
 I'm a Computer Science student specializing in **Information Systems Development (DSI)** at ISET Bizerte, Tunisia.
 
