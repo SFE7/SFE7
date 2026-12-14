@@ -148,6 +148,23 @@ Built with Laravel 12, Blade, Tailwind CSS, and MySQL, with a focus on simplicit
 - **UI:** Responsive design, reusable components, Lucide Icons.
 - **Core Concepts:** CRUD operations, inventory management, stock IN/OUT tracking, search, filtering, and reporting.
 
+
+💰 MoneyWise
+
+An offline personal finance app that helps users track income and expenses, organize them by category, and keep an eye on their budgets through a clean, simple mobile interface.
+
+Built with Flutter, Dart, Provider, and SQLite, with a focus on simplicity, privacy, and accurate money handling in Tunisian Dinar (TND).
+
+📱 Application Walkthrough
+<table> <tr> <td align="center" valign="top" width="50%"> <img src="assets/moneywise/home.jpg" alt="MoneyWise home screen with balance, budgets and recent transactions" width="260"><br> <sub><b>Home</b> — Monthly balance, total income, expenses, budgets, and recent transactions at a glance.</sub> </td> <td align="center" valign="top" width="50%"> <img src="assets/moneywise/add-income.jpg" alt="MoneyWise add income form" width="260"><br> <sub><b>Add Income</b> — Record income with an amount, category, note, and date.</sub> </td> </tr> <tr> <td align="center" valign="top" width="50%"> <img src="assets/moneywise/add-expense.jpg" alt="MoneyWise add expense form" width="260"><br> <sub><b>Add Expense</b> — Record an expense with an amount, category, note, and date.</sub> </td> <td align="center" valign="top" width="50%"> <img src="assets/moneywise/settings.jpg" alt="MoneyWise category settings" width="260"><br> <sub><b>Settings</b> — Add, edit, and delete income and expense categories.</sub> </td> </tr> </table>
+🛠️ Key Technologies & Concepts
+Mobile: Flutter, Dart, Android.
+State Management: Provider.
+Database: SQLite with sqflite, stored locally on the device.
+UI: Dark theme, rounded cards, floating bottom navigation.
+Core Concepts: CRUD operations, income and expense tracking, category management, budgeting, and offline-first design.
+
+
 ---
 
 ### 📊 GitHub Statistics
