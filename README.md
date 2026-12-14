@@ -87,6 +87,67 @@ A real-time collaborative brainstorming SaaS platform where teams brainstorm tog
 - Docker containerization
 - Eureka service discovery and Resilience4j circuit breakers
 
+
+#### 📦 [StockFlow](https://github.com/SFE7/stockFlow)
+
+A modern inventory management platform designed for small businesses. StockFlow helps business owners and employees manage products, track stock movements, monitor performance, and simplify daily inventory operations through an intuitive, multilingual interface.
+
+Built with Laravel 12, Blade, Tailwind CSS, and MySQL, with a focus on simplicity, accessibility, and efficient stock management.
+
+<p align="center">
+  <img src="assets/landing-page.jpg" alt="StockFlow landing page" width="100%">
+</p>
+
+### 🚀 Application Walkthrough
+
+<p align="center">
+  <img src="assets/demo-first-login.jpg" alt="First login experience featuring three introductory cards" width="100%">
+</p>
+
+<p align="center">
+  <sub><b>First Login Experience</b> — A quick introduction through three visual cards, helping users understand the application and get started.</sub>
+</p>
+
+<p align="center">
+  <img src="assets/demo2.jpg" alt="StockFlow application navigation walkthrough" width="100%">
+</p>
+
+<p align="center">
+  <sub><b>Complete Application Walkthrough</b> — Explore the application step by step, navigating through every available menu option, one after another, until the entire walkthrough is completed.</sub>
+</p>
+
+### 🎨 Themes & Localization
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/light-mode.jpg" alt="StockFlow light theme" width="100%">
+      <sub><b>Light Mode</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/dark-mode.jpg" alt="StockFlow dark theme" width="100%">
+      <sub><b>Dark Mode</b></sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/multi-language.gif" alt="StockFlow multilingual interface demonstration" width="80%">
+</p>
+
+<p align="center">
+  <sub><b>Multilingual Experience</b> — Switch between English, French, and Arabic, with support for different language directions.</sub>
+</p>
+
+### 🛠️ Key Technologies & Concepts
+
+- **Backend:** Laravel 12, PHP, MVC architecture, Eloquent ORM.
+- **Frontend:** Blade Templates, Tailwind CSS, JavaScript.
+- **Database:** MySQL, relational database design.
+- **Authentication:** Laravel authentication and session management.
+- **UI:** Responsive design, reusable components, Lucide Icons.
+- **Core Concepts:** CRUD operations, inventory management, stock IN/OUT tracking, search, filtering, and reporting.
+
 ---
 
 ### 📊 GitHub Statistics
