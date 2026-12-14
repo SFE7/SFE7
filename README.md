@@ -55,16 +55,37 @@ I enjoy building software, exploring system architecture, and turning ideas into
 
 #### 🧠 [MindSpark](https://github.com/SFE7/MindSpark)
 
-A real-time collaborative brainstorming platform designed to help teams share, organize, and develop ideas together.
+A real-time collaborative brainstorming SaaS platform where teams brainstorm together with AI tools, and can upgrade their plan for higher limits and more powerful AI models. Built as an Android app (Kotlin), an Angular web app, and a Spring Boot microservices backend.
+
+<p align="center">
+  <img src="mindspark-realtime.gif" alt="MindSpark real-time collaboration demo" width="100%">
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="mindspark-ai.gif" alt="MindSpark AI tools" width="100%"><br>
+      <sub><b>AI brainstorming tools</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="mindspark-upgrade.gif" alt="MindSpark plan upgrade and payment" width="100%"><br>
+      <sub><b>Plan upgrade & payment</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="mindspark-export.gif" alt="MindSpark session export" width="100%"><br>
+      <sub><b>Session export</b></sub>
+    </td>
+  </tr>
+</table>
 
 **Key technologies & concepts:**
-- Spring Boot microservices architecture.
-- Angular frontend.
-- WebSocket-based real-time communication.
-- Apache Kafka for event-driven communication.
-- Keycloak authentication and authorization.
-- Docker containerization.
-- Eureka service discovery and Resilience4j circuit breakers.
+- Spring Boot microservices architecture
+- Angular web app and Kotlin Android app
+- WebSocket-based real-time communication
+- Apache Kafka for event-driven communication
+- Keycloak authentication and authorization
+- Docker containerization
+- Eureka service discovery and Resilience4j circuit breakers
 
 ---
 
