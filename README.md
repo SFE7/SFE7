@@ -58,7 +58,7 @@ I enjoy building software, exploring system architecture, and turning ideas into
 A real-time collaborative brainstorming SaaS platform where teams brainstorm together with AI tools, and can upgrade their plan for higher limits and more powerful AI models. Built as an Android app (Kotlin), an Angular web app, and a Spring Boot microservices backend.
 
 <p align="center">
-  <img src="assets/mindspark-realtime.gif" alt="MindSpark real-time collaboration demo" width="100%">
+  <img src="assets/mindspark-realtime.png" alt="MindSpark real-time collaboration demo" width="100%">
 </p>
 
 <table>
